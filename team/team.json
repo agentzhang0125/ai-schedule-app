@@ -1,0 +1,8 @@
+{
+ "schema": 1,
+ "project": "ai-schedule-app",
+ "title": "AI-scheduleApp",
+ "branch": "main",
+ "pm": "",
+ "stale_days": 3
+}
